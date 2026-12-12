@@ -3,6 +3,27 @@
 <table>
 <thead><tr><th>数据集名称</th><th>介绍</th><th>下载地址</th></tr></thead>
 <tbody>
+<tr><td>无人机视角航拍遥感图像屋顶附属设施空调热水器太阳能光伏板检测数据集VOC+YOLO格式642张3类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXlJhxZg==">下载</a></td></tr>
+<tr><td>菠萝苗与杂草检测数据集VOC+YOLO格式618张2类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXlJhwbA==">下载</a></td></tr>
+<tr><td>无人机视角航拍可见光与红外屋顶缺陷检测数据集VOC+YOLO格式2139张5类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXlJhwaw==">下载</a></td></tr>
+<tr><td>电力场景输电塔上螺栓缺失检测数据集VOC+YOLO格式702张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXlJhwaQ==">下载</a></td></tr>
+<tr><td>场景文字区域英文文字区域检测数据集VOC+YOLO格式3000张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXlJhwZA==">下载</a></td></tr>
+<tr><td>在岗玩手机检测数据集VOC+YOLO格式4903张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXlJhvag==">下载</a></td></tr>
+<tr><td>轮胎缺陷检测数据集VOC+YOLO格式1197张18类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXlJhuaw==">下载</a></td></tr>
+<tr><td>电力场景电力施工手套佩戴检测数据集VOC+YOLO格式600张2类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXlJhuaA==">下载</a></td></tr>
+<tr><td>水果忍者游戏元素检测数据集VOC+YOLO格式2206张11类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXlJhuZw==">下载</a></td></tr>
+<tr><td>化学实验室设备器具检测数据集VOC+YOLO格式11658张37类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXlJhuZg==">下载</a></td></tr>
+<tr><td>城市街道路口路桩状态损坏掉落检测数据集VOC+YOLO格式1843张4类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXlJdyaA==">下载</a></td></tr>
+<tr><td>番茄花西红柿花检测数据集VOC+YOLO格式201张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXlJZxaA==">下载</a></td></tr>
+<tr><td>无人机视角建筑外墙壁立面缺陷检测数据集VOC+YOLO格式236张7类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXlJZrZg==">下载</a></td></tr>
+<tr><td>智慧交通雨雪天气路面状况数据集路面干燥湿滑结冰积雪识别分割数据集labelme格式646张4类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXk59uaw==">下载</a></td></tr>
+<tr><td>电力场景输电线路红外过热检测数据集VOC+YOLO格式2253张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXlJZuZw==">下载</a></td></tr>
+<tr><td>电子垃圾废弃物图像分类数据集27520张18类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXk5pyZA==">下载</a></td></tr>
+<tr><td>钢铁生产线上钢坯检测数据集VOC+YOLO格式1242张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXk5lqZQ==">下载</a></td></tr>
+<tr><td>薰衣草检测数据集VOC+YOLO格式2242张1类别有增强</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXk5lqZA==">下载</a></td></tr>
+<tr><td>电动滑板车载人与头盔佩戴检测数据集VOC+YOLO格式3121张5类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXk5lxag==">下载</a></td></tr>
+<tr><td>智慧铁路铁轨紧固件扣件缺陷检测数据集VOC+YOLO格式500张6类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXkp9saA==">下载</a></td></tr>
+<tr><td>糖尿病白内障黄斑变性眼底图像分类数据集1992张4类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXk5dyag==">下载</a></td></tr>
 <tr><td>百香果病害检测数据集VOC+YOLO格式608张3类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXk5dqbQ==">下载</a></td></tr>
 <tr><td>遥感图像电力能源设备基础设施检测数据集VOC+YOLO格式1388张6类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXk5dpbA==">下载</a></td></tr>
 <tr><td>电力场景工作人员抽烟检测数据集VOC+YOLO格式803张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXk5dpag==">下载</a></td></tr>
@@ -3151,7 +3172,6 @@
 <tr><td>[数据集][图像分类]蔬菜分类数据集2.1万张15类豆子苦瓜葫芦茄子西兰花卷心菜辣椒胡萝卜花椰菜黄瓜木瓜土豆南瓜萝卜和西红柿</td><td><a href="https://blog.csdn.net/FL1768317420/article/details/141566731">详情</a></td><td><a href="https://mbd.pub/o/bread/mbd-YZaWlZtvbA==">下载</a></td></tr>
 <tr><td>电力场景光伏板航拍鸟粪缺陷检测数据集VOC+YOLO格式367张1类别</td><td><a href="https://blog.csdn.net/FL1768317420/article/details/141557357">详情</a></td><td><a href="info.md">下载</a></td></tr>
 <tr><td>骨折检测数据集VOC+YOLO格式2060张7类</td><td><a href="https://blog.csdn.net/FL1768317420/article/details/141530896">详情</a></td><td><a href="info.md">下载</a></td></tr>
-<tr><td>电力场景输电线路红外过热检测数据集VOC+YOLO格式2253张1类别</td><td><a href="https://blog.csdn.net/FL1768317420/article/details/141474100">详情</a></td><td><a href="info.md">下载</a></td></tr>
 <tr><td>电力场景配电变压器检测数据集VOC+YOLO格式2994张1类别</td><td><a href="https://blog.csdn.net/FL1768317420/article/details/141473678">详情</a></td><td><a href="info.md">下载</a></td></tr>
 <tr><td>电力场景输电线路螺栓销钉缺失检测数据集VOC+YOLO格式2504张4类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWl59waQ==">下载</a></td></tr>
 <tr><td>电力场景变电站控制柜状态检测数据集VOC+YOLO格式3000张16类别</td><td><a href="https://blog.csdn.net/FL1768317420/article/details/141465891">详情</a></td><td><a href="info.md">下载</a></td></tr>
