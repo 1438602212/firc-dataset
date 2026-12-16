@@ -3,6 +3,17 @@
 <table>
 <thead><tr><th>数据集名称</th><th>介绍</th><th>下载地址</th></tr></thead>
 <tbody>
+<tr><td>电力场景电力设备漏油油污检测数据集VOC+YOLO格式4357张10类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaYl55tbQ==">下载</a></td></tr>
+<tr><td>工业传送带上可回收垃圾分拣废弃物瓶罐盒垃圾检测数据集VOC+YOLO格式2965张28类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXmJlqaA==">下载</a></td></tr>
+<tr><td>飞机机身覆雪有雪检测数据集VOC+YOLO格式423张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaYl5lqZw==">下载</a></td></tr>
+<tr><td>电力场景电杆及周边火灾烟雾火花检测数据集VOC+YOLO格式156张5类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaYk5dsZg==">下载</a></td></tr>
+<tr><td>管道水管泄漏检测数据集VOC+YOLO格式5084张2类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaYkphqZA==">下载</a></td></tr>
+<tr><td>工业生产车间人员焊接安全防护检测数据集VOC+YOLO格式2036张5类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXlZZtaQ==">下载</a></td></tr>
+<tr><td>包裹与条码实例分割数据集labelme格式407张2类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXlJ5saw==">下载</a></td></tr>
+<tr><td>番茄西红柿根茎识别分割数据集labelme格式252张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXlJxqZw==">下载</a></td></tr>
+<tr><td>风力叶片缺陷检测数据集VOC+YOLO格式2217张8类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXlJtrbQ==">下载</a></td></tr>
+<tr><td>工厂车间流水线上手册说明书与手柄检测数据集VOC+YOLO格式6809张2类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXlJlvag==">下载</a></td></tr>
+<tr><td>电力场景输电线路电力设备及标识牌检测数据集VOC+YOLO格式1289张7类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXlJlvZg==">下载</a></td></tr>
 <tr><td>无人机视角航拍遥感图像屋顶附属设施空调热水器太阳能光伏板检测数据集VOC+YOLO格式642张3类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXlJhxZg==">下载</a></td></tr>
 <tr><td>菠萝苗与杂草检测数据集VOC+YOLO格式618张2类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXlJhwbA==">下载</a></td></tr>
 <tr><td>无人机视角航拍可见光与红外屋顶缺陷检测数据集VOC+YOLO格式2139张5类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXlJhwaw==">下载</a></td></tr>
